@@ -1,0 +1,32 @@
+version: 2
+sources:
+- name: staging
+  schema: staging
+  tables:
+  - name: 1_Demand_Cart
+    identifier: 1_Demand_Cart
+    description: ''
+  - name: 1_Demand_Form___VDC
+    identifier: 1_Demand_Form___VDC
+    description: ''
+  - name: 1_Field_Verification_Form
+    identifier: 1_Field_Verification_Form
+    description: ''
+  - name: 1_Shed_Verification_Form
+    identifier: 1_Shed_Verification_Form
+    description: ''
+  - name: 1_Training_Form___ED
+    identifier: 1_Training_Form___ED
+    description: ''
+  - name: 2_beneficiary_details_of_scheme
+    identifier: 2_beneficiary_details_of_scheme
+    description: ''
+  - name: 3_actual_beneficiary_details
+    identifier: 3_actual_beneficiary_details
+    description: ''
+  - name: 3_without_group_demand_details
+    identifier: 3_without_group_demand_details
+    description: ''
+  - name: Program_Master
+    identifier: Program_Master
+    description: ''
