@@ -14,6 +14,7 @@ SELECT
 "select_gp_text_",
 "select_program_text_",
 "source",
+"demand_cart_date_text_",
 CASE
     WHEN "source" = 'BULK_UPLOAD' THEN 'Confirmed Demand'
     WHEN "progress" = 'Completed' THEN 'Confirmed Demand'
